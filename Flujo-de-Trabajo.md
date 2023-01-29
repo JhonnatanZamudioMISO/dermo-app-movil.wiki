@@ -1,5 +1,5 @@
 ## Contexto:
-La aplicación de flujos de trabajo automatiza la secuencias acciones, actividades o tareas utilizadas en un proceso. Aportando beneficios a un conjunto de colaboradores que trabajan en un mismo repositorio de datos generando entidades asociadas al trabajo particular que se verá reflejado en un trabajo común de forma organizada.
+La aplicación de flujos de trabajo automatiza la secuencia de acciones, actividades o tareas utilizadas en un proceso. Aportando beneficios a un conjunto de colaboradores que trabajan en un mismo repositorio de datos generando entidades asociadas al trabajo particular que se verá reflejado en un trabajo común de forma organizada.
 ## Beneficios:
 ● Reflejar, mecanizar y automatizar los métodos y organización en el sistema de
 información.
