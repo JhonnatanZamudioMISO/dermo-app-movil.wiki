@@ -39,7 +39,7 @@ reduciendo considerablemente los conflictos generados entre el código de los de
 ### *Acuerdos de trabajo*
 ---
 
-1. Para desarrollos con el IDE Android Studio se recomienda instalar el plugin Git Flow Integration versión 0.7.4 o superior de Opher Vishnia.
+1. Para desarrollos con el IDE Android Studio se recomienda instalar el plugin Git Flow Integration for Intellij versión 0.7.10 o superior de Rubin Carter.
 2. A cada uno de los desarrolladores el líder técnico debe asignar el issues que contiene la información general de la Historia de Usuario o Definición Funcional de la nueva característica.
 3. Cada desarrollador que compone el “Team Development” debe tener una copia local del repositorio remoto.
 4. Para resolver cada Historia de Usuario o Definición Funcional, el desarrollador debe actualizar la rama develop.
